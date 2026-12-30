@@ -8,7 +8,7 @@ Internet poker started in 1998, when Planet Poker launched on a very new World W
 
 Planet Poker was clunky, but it built a modest following and proved that real-money poker could work online. Then, in an extraordinary act of hubris, they published their card-shuffling algorithm on their website. It turned out to be easily exploitable, and the site faded away.
 
-In 2000 a much more technically capable company, Paradise Poker, launched a slicker cardroom built on the latest technology. Better features and better stability made it the clear industry leader, until better-funded marketing-led companies took over.
+In 2000 a much more technically capable company, Paradise Poker, launched a slicker cardroom built on the latest technology. Better features and better stability made it the clear industry leader, until better-funded marketing-led companies eventually took over.
 
 ## Big Bet Poker
 In the late 90s I worked as an IBM project manager for a film company in Hollywood, and in my spare time I learned to play poker in the cardrooms of South LA. Back in London, I could see the web was about to take off, so I decided to build a cardroom of my own: Big Bet Poker, specialising in English-style pot-limit hold'em tournaments. How hard could it be?
@@ -34,7 +34,7 @@ A poker server is much more demanding. It has to be:
 
 - **Real-time.** Every player action must reach everyone else at the table immediately. A player who takes longer than 20 seconds to act is timed out.
 - **Scalable.** Some sites were advertising $1m tournaments, so we expected thousands of concurrent players.
-- **Robust.** A poker room needs a critical mass of busy tables to attract new players. An unplanned outage is an inconvenience for a sportsbook or casino; for a poker room it is a death sentence. If a game stops, it must be back within a minute or the players drift away and never return.
+- **Robust.** A poker room needs a critical mass of busy tables to attract new players. An unplanned outage is an inconvenience for a sportsbook or casino; for a poker room it is a death sentence. If a game stops, it must be back without losing player money within a minute or the players drift away and never return.
 - **Always on.** Play runs 24/7, so software updates have to roll out without downtime.
 
 As an application developer I was preoccupied with game features, UX and data and would have preferred the infrastructure to handle these requirements out of the box. Nothing available at the time did that and kept the data safe too, so we had to roll our own.
