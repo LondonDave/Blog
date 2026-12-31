@@ -119,7 +119,7 @@ A player's bet then goes like this:
 
 Waiting for the bucket may delay bets by about 100ms, but on a poker table nobody will notice. Future versions may confirm the write after a local copy.
 
-And when the cleaner unplugs a machine? Its lease runs out, another machine claims its tables and restores each one to its last confirmed action. The players' websockets will have dropped, so the clients will reconnect and reload the table. In early tests this all takes about 20 seconds.
+And when the cleaner unplugs a machine? Its lease runs out, another machine claims its tables and restores each one to its last confirmed action. The players' websockets will have dropped, so the clients will reconnect and reload the table. In early tests this all takes about 20 seconds. You can see Ryan Dahl himself doing a demo: [Ryan Dahl Demo](https://cloudflare.tv/videos/self-hosting-durable-objects)
 
 It's early days. The clustering in workerd is an experimental first release and isn't ready for production, so I wouldn't run a real-money poker room on it yet. But the design promises around a thousand active tables per machine, recovery from a dead machine in about 20 seconds, no lost player actions and no database server to fail. We spent 6 months building something less capable in 2002, and soon it could be available off the shelf.
 
