@@ -1,4 +1,4 @@
-# Building a Poker Room, Then and Now
+# I Built a Poker Server in 2002. Here's How I'd Do It Now
 
 ## tl;dr
 In 2002 I set out to build a real-money online poker room, and we had to invent our own scaling, failover and recovery. This is the story of what has changed in the 25 years since, and how Cloudflare's Durable Objects and workerd, its open-source runtime, are close to providing scalable, robust real-time infrastructure out of the box.
